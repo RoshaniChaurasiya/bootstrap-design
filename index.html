@@ -1,0 +1,778 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diamond Project</title>
+
+  <!-- Bootstrap CSS (latest) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- custom CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <header class="site-header">
+    <div class="container-fluid m-2">
+      <div class="row align-items-center">
+
+        <!-- Left Section -->
+        <div class="col-12 col-lg-4 d-flex align-items-center justify-content-between">
+          <!-- Logo (visible left on mobile only) -->
+          <a href="#" class="d-lg-none">
+            <img src="/Assests/Logo.png" alt="Logo" style="max-height: 50px;" />
+          </a>
+
+          <!-- Hamburger toggler (only on mobile) -->
+          <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+            aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <!-- Desktop: Search + Dropdown menus -->
+          <div class="d-none d-lg-block">
+            <!-- Search -->
+            <div class="d-flex align-items-center mb-2 py-2">
+              <i class="bi bi-search me-2"></i>
+              <input type="text" class="form-control form-control-sm border-0" placeholder="Search entire store here...">
+            </div>
+
+            <!-- Dropdown Menus -->
+            <div class="d-flex flex-wrap gap-1 fs-6">
+              <div class="dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Engagement Ring</a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Option 1</a></li>
+                  <li><a class="dropdown-item" href="#">Option 2</a></li>
+                </ul>
+              </div>
+              <div class="dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Wedding Ring</a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Option 1</a></li>
+                  <li><a class="dropdown-item" href="#">Option 2</a></li>
+                </ul>
+              </div>
+              <div class="dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Fine Jewelry</a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Option 1</a></li>
+                </ul>
+              </div>
+              <div class="dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Gemstone</a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Option 1</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Center Section (Logo on desktop) -->
+        <div class="col-12 col-lg-4 text-center my-2 my-lg-0 d-none d-lg-block">
+          <a href="#">
+            <img src="/Assests/Logo.png" alt="Logo" style="max-height: 60px;">
+          </a>
+        </div>
+
+        <!-- Right Section -->
+        <div class="col-12 col-lg-4 d-none d-lg-block">
+          <!-- Top row: VAT + language + icon -->
+          <div class="d-flex justify-content-end align-items-center mb-2 gap-3 py-2">
+            <small class="text-muted">EXCL. Vat (Non-EU countries)</small>
+            <div class="dropdown">
+              <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">EN</a>
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li><a class="dropdown-item" href="#">EN</a></li>
+                <li><a class="dropdown-item" href="#">FR</a></li>
+              </ul>
+            </div>
+            <i class="bi bi-globe"></i>
+          </div>
+          <!-- Bottom row: icons -->
+          <div class="d-flex justify-content-end gap-4">
+            <a href="#" class="text-dark"><i class="bi bi-heart fs-5"></i></a>
+            <a href="#" class="text-dark"><i class="bi bi-cart fs-5"></i></a>
+            <a href="#" class="text-dark"><i class="bi bi-person fs-5"></i></a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Collapsible Menu (Mobile only) -->
+      <div class="collapse navbar-collapse d-lg-none mt-3" id="mainNavbar">
+        <!-- Search -->
+        <div class="d-flex align-items-center mb-3">
+          <i class="bi bi-search me-2"></i>
+          <input type="text" class="form-control form-control-sm" placeholder="Search entire store here...">
+        </div>
+
+        <!-- Dropdown Menus -->
+        <div class="d-flex flex-column gap-2 mb-3">
+          <a class="nav-link" href="#">Engagement Ring</a>
+          <a class="nav-link" href="#">Wedding Ring</a>
+          <a class="nav-link" href="#">Fine Jewelry</a>
+          <a class="nav-link" href="#">Gemstone</a>
+        </div>
+
+        <!-- VAT + Language -->
+        <div class="mb-3">
+          <small class="text-muted">EXCL. Vat (Non-EU countries)</small>
+        </div>
+        <div class="dropdown mb-3">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">EN</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">EN</a></li>
+            <li><a class="dropdown-item" href="#">FR</a></li>
+          </ul>
+        </div>
+
+        <!-- Icons -->
+        <div class="d-flex gap-3">
+          <a href="#" class="text-dark"><i class="bi bi-heart fs-5"></i></a>
+          <a href="#" class="text-dark"><i class="bi bi-cart fs-5"></i></a>
+          <a href="#" class="text-dark"><i class="bi bi-person fs-5"></i></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Banner Section -->
+  <section class="banner">
+    <!-- Banner image -->
+    <img src="Assests/Mask Group 38.png" alt="Banner" class="w-100 banner-img">
+  </section>
+
+  <!-- Black Background Text Section -->
+  <section class="banner-text bg-dark text-center text-white py-4">
+    <div class="container">
+      <h3 class="display-4 mb-3">The promise of love</h3>
+      <p class="mb-4">We don't sell jewelry, we sell memories</p>
+      <a href="#" class="btn btn-outline-light btn-lg">Explore Now</a>
+    </div>
+  </section>
+
+  <!-- Discover Diamond Cuts Section -->
+  <section class="diamond-section position-relative text-center my-5">
+    <!-- Black Overlay with Content -->
+    <div class="diamond-overlay d-flex flex-column justify-content-center align-items-center">
+      <div class="container py-5">
+        <!-- Title & Text -->
+        <h5 class="mb-3">DISCOVER DIAMOND CUTS</h5>
+        <p class="mb-2">Our diamond cutters are master in the intense work done</p>
+        <p class="mb-5">
+          In order to get your diamond to sparkle. Select a cut in order to look for jewellery in your desired style.
+        </p>
+
+        <!-- Diamond Cuts Row -->
+        <div class="row justify-content-center text-center">
+          <div class="col-4 col-md">
+            <img src="Assests/brilliant.svg" alt="Brilliant" class="diamond-img mb-2">
+            <p>Brilliant</p>
+          </div>
+          <div class="col-4 col-md">
+            <img src="Assests/cushion_2x.svg" alt="Cushion" class="diamond-img mb-2">
+            <p>Cushion</p>
+          </div>
+          <div class="col-4 col-md">
+            <img src="Assests/princess_2x.svg" alt="Princess" class="diamond-img mb-2">
+            <p>Princess</p>
+          </div>
+          <div class="col-4 col-md">
+            <img src="Assests/emerald_2x.svg" alt="Emerald" class="diamond-img mb-2">
+            <p>Emerald</p>
+          </div>
+          <div class="col-4 col-md">
+            <img src="Assests/ovaal_2x.svg" alt="Oval" class="diamond-img mb-2">
+            <p>Oval</p>
+          </div>
+          <div class="col-4 col-md">
+            <img src="Assests/hart_2x.svg" alt="Heart" class="diamond-img mb-2">
+            <p>Heart</p>
+          </div>
+          <div class="col-4 col-md">
+            <img src="Assests/Marquise.svg" alt="Marquise" class="diamond-img mb-2">
+            <p>Marquise</p>
+          </div>
+          <div class="col-4 col-md">
+            <img src="Assests/radiant_2x.svg" alt="Radiant" class="diamond-img mb-2">
+            <p>Radiant</p>
+          </div>
+          <div class="col-4 col-md">
+            <img src="Assests/peer_2x.svg" alt="Pear" class="diamond-img mb-2">
+            <p>Pear</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Shop by Category Section -->
+  <section class="shop-category text-center py-5">
+    <!-- Heading -->
+    <h5 class="mb-3">Shop By Category</h5>
+    <p class="mb-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit.Sed do eiusmod</p>
+    <p class="mb-5">tempor incididunt ut labore et dolore magna aliqua.</p>
+
+    <!-- Category Images -->
+    <div class="row justify-content-center g-5">
+      <div class="col-12 col-md-4 col-lg-2">
+        <div class="category-card position-relative">
+          <img src="Assests/engagement.png" alt="Engagement Rings" class="img-fluid">
+          <div class="category-label">Engagement Rings</div>
+        </div>
+      </div>
+      <div class="col-12 col-md-4 col-lg-2">
+        <div class="category-card position-relative">
+          <img src="Assests/wedding.png" alt="Wedding Rings" class="img-fluid">
+          <div class="category-label">Wedding Rings</div>
+        </div>
+      </div>
+      <div class="col-12 col-md-4 col-lg-2">
+        <div class="category-card position-relative">
+          <img src="Assests/earrings.png" alt="Diamond Earrings" class="img-fluid">
+          <div class="category-label">Diamond Earrings</div>
+        </div>
+      </div>
+      <div class="col-12 col-md-4 col-lg-2">
+        <div class="category-card position-relative">
+          <img src="Assests/necklaces.png" alt="Diamond Necklaces" class="img-fluid">
+          <div class="category-label">Diamond Necklaces</div>
+        </div>
+      </div>
+      <div class="col-12 col-md-4 col-lg-2">
+        <div class="category-card position-relative">
+          <img src="Assests/bracelets.png" alt="Diamond Bracelets" class="img-fluid">
+          <div class="category-label">Diamond Bracelets</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wedding Rings Banner Section -->
+  <section class="wedding-ring-banner d-flex align-items-center px-5">
+    <div class="container-fluid me-5">
+      <div class="row me-5">
+        <!-- Left-aligned text -->
+        <div class="col-lg-6 text-white text-start text-sm-start me-5">
+          <h4 class="fw-normal fs-1">FEEL EVERY</h4>
+          <h3 class="fw-bold display-1">MOMENT</h3>
+          <h5 class="fw-normal fs-5 mb-4">WITH OUR DIAMOND WEDDING RINGS</h5>
+          <a href="#" class="btn btn-outline-light btn-lg">Shop Wedding Rings <i class="bi bi-heart fs-5"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- New Arrivals Section -->
+  <section class="new-arrivals my-5">
+    <div class="container-fluid text-center">
+      <!-- Heading -->
+      <h5 class="mb-3">NEW ARRIVALS</h5>
+      <p class="mb-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      <p class="mb-5">Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+
+      <!-- Desktop Grid (hidden on mobile) -->
+      <div class="row g-3 justify-content-center d-none d-md-flex">
+        <!-- Product 1 -->
+        <div class="col-lg-2 col-md-10">
+          <div class="card position-relative">
+            <img src="Assests/one front.png" class="card-img-top" alt="Engagement Rings">
+            <div class="stars-icon position-absolute top-0 start-0 p-2">
+              <i class="bi bi-heart fs-5"></i>
+            </div>
+            <div class="stars-icon position-absolute top-0 end-0 p-2">
+              <i class="bi bi-star-fill fs-5"></i>
+              <i class="bi bi-star-fill fs-5"></i>
+              <i class="bi bi-star-fill fs-5"></i>
+              <i class="bi bi-star-half fs-5"></i>
+              <i class="bi bi-star fs-5"></i>
+            </div>
+            <div class="card-body text-center">
+              <h5 class="card-title">Engagement Rings</h5>
+              <p class="card-text mb-2">Beautiful hand rings for your special day.</p>
+              <p class="card-text"><strong>Starting From $510.56</strong></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="col-lg-2 col-md-10">
+          <div class="card position-relative">
+            <img src="Assests/one front-1.png" class="card-img-top" alt="Diamond Earrings">
+            <div class="stars-icon position-absolute top-0 start-0 p-2">
+              <i class="bi bi-heart fs-5"></i>
+            </div>
+            <div class="stars-icon position-absolute top-0 end-0 p-2">
+              <i class="bi bi-star-fill fs-5"></i>
+              <i class="bi bi-star-fill fs-5"></i>
+              <i class="bi bi-star-fill fs-5"></i>
+              <i class="bi bi-star-half fs-5"></i>
+              <i class="bi bi-star fs-5"></i>
+            </div>
+            <div class="card-body text-center">
+              <h5 class="card-title">Diamond Earrings</h5>
+              <p class="card-text mb-2">Elegant earrings to sparkle every moment.</p>
+              <p class="card-text"><strong>Starting From $430.75</strong></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="col-lg-2 col-md-10">
+          <div class="card position-relative">
+            <img src="Assests/one front-2.png" class="card-img-top" alt="Diamond Necklaces">
+            <div class="stars-icon position-absolute top-0 start-0 p-2">
+              <i class="bi bi-heart fs-5"></i>
+            </div>
+            <div class="stars-icon position-absolute top-0 end-0 p-2">
+              <i class="bi bi-star-fill fs-5"></i>
+              <i class="bi bi-star-fill fs-5"></i>
+              <i class="bi bi-star-fill fs-5"></i>
+              <i class="bi bi-star-half fs-5"></i>
+              <i class="bi bi-star fs-5"></i>
+            </div>
+            <div class="card-body text-center">
+              <h5 class="card-title">Diamond Necklaces</h5>
+              <p class="card-text mb-2">Luxury necklaces crafted with precision.</p>
+              <p class="card-text"><strong>Starting From $780.99</strong></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="col-lg-2 col-md-10">
+          <div class="card position-relative">
+            <img src="Assests/one front-3.png" class="card-img-top" alt="Diamond Bracelets">
+            <div class="stars-icon position-absolute top-0 start-0 p-2">
+              <i class="bi bi-heart fs-5"></i>
+            </div>
+            <div class="stars-icon position-absolute top-0 end-0 p-2">
+              <i class="bi bi-star-fill fs-5"></i>
+              <i class="bi bi-star-fill fs-5"></i>
+              <i class="bi bi-star-fill fs-5"></i>
+              <i class="bi bi-star-half fs-5"></i>
+              <i class="bi bi-star fs-5"></i>
+            </div>
+            <div class="card-body text-center">
+              <h5 class="card-title">Diamond Bracelets</h5>
+              <p class="card-text mb-2">Exquisite bracelets to complete your look.</p>
+              <p class="card-text"><strong>Starting From $620.40</strong></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Carousel (hidden on desktop) -->
+      <div id="arrivalsCarousel" class="carousel slide d-md-none" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <!-- Product 1 -->
+          <div class="carousel-item active">
+            <div class="card position-relative mx-auto">
+              <img src="Assests/one front.png" class="card-img-top" alt="Engagement Rings">
+              <!-- Heart Icon -->
+              <div class="position-absolute top-0 start-0 p-2">
+                <i class="bi bi-heart fs-5"></i>
+              </div>
+              <!-- Stars -->
+              <div class="position-absolute top-0 end-0 p-2">
+                <i class="bi bi-star-fill fs-5"></i>
+                <i class="bi bi-star-fill fs-5"></i>
+                <i class="bi bi-star-fill fs-5"></i>
+                <i class="bi bi-star-half fs-5"></i>
+                <i class="bi bi-star fs-5"></i>
+              </div>
+              <div class="card-body text-center">
+                <h5 class="card-title">Engagement Rings</h5>
+                <p class="card-text mb-2">Beautiful handcrafted rings for your special day.</p>
+                <p class="card-text"><strong>Starting From $510.56</strong></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Repeat same structure for other products -->
+          <!-- Product 2 -->
+          <div class="carousel-item">
+            <div class="card position-relative mx-auto">
+              <img src="Assests/one front-1.png" class="card-img-top" alt="Diamond Earrings">
+              <div class="position-absolute top-0 start-0 p-2">
+                <i class="bi bi-heart fs-5"></i>
+              </div>
+              <div class="position-absolute top-0 end-0 p-2">
+                <i class="bi bi-star-fill fs-5"></i>
+                <i class="bi bi-star-fill fs-5"></i>
+                <i class="bi bi-star-fill fs-5"></i>
+                <i class="bi bi-star-half fs-5"></i>
+                <i class="bi bi-star fs-5"></i>
+              </div>
+              <div class="card-body text-center">
+                <h5 class="card-title">Diamond Earrings</h5>
+                <p class="card-text mb-2">Elegant earrings to sparkle every moment.</p>
+                <p class="card-text"><strong>Starting From $430.75</strong></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="carousel-item">
+            <div class="card position-relative mx-auto">
+              <img src="Assests/one front-2.png" class="card-img-top" alt="Diamond Necklaces">
+              <div class="position-absolute top-0 start-0 p-2">
+                <i class="bi bi-heart fs-5"></i>
+              </div>
+              <div class="position-absolute top-0 end-0 p-2">
+                <i class="bi bi-star-fill fs-5"></i>
+                <i class="bi bi-star-fill fs-5"></i>
+                <i class="bi bi-star-fill fs-5"></i>
+                <i class="bi bi-star-half fs-5"></i>
+                <i class="bi bi-star fs-5"></i>
+              </div>
+              <div class="card-body text-center">
+                <h5 class="card-title">Diamond Necklaces</h5>
+                <p class="card-text mb-2">Luxury necklaces crafted with precision.</p>
+                <p class="card-text"><strong>Starting From $780.99</strong></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="carousel-item">
+            <div class="card position-relative mx-auto">
+              <img src="Assests/one front-3.png" class="card-img-top" alt="Diamond Bracelets">
+              <div class="position-absolute top-0 start-0 p-2">
+                <i class="bi bi-heart fs-5"></i>
+              </div>
+              <div class="position-absolute top-0 end-0 p-2">
+                <i class="bi bi-star-fill fs-5"></i>
+                <i class="bi bi-star-fill fs-5"></i>
+                <i class="bi bi-star-fill fs-5"></i>
+                <i class="bi bi-star-half fs-5"></i>
+                <i class="bi bi-star fs-5"></i>
+              </div>
+              <div class="card-body text-center">
+                <h5 class="card-title">Diamond Bracelets</h5>
+                <p class="card-text mb-2">Exquisite bracelets to complete your look.</p>
+                <p class="card-text"><strong>Starting From $620.40</strong></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#arrivalsCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon bg-dark rounded-circle p-3"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#arrivalsCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon bg-dark rounded-circle p-3"></span>
+        </button>
+      </div>
+
+
+      <!-- Show More -->
+      <a href="#" class="btn btn-outline-dark btn-lg my-5">Show More</a>
+    </div>
+  </section>
+
+  <!-- Holiday Banner Section -->
+  <section class="holiday-banner py-5 my-5">
+    <div class="container-fluid">
+      <div class="row align-items-center">
+
+        <!-- Image for Mobile (hidden on desktop) -->
+        <div class="col-12 d-lg-none">
+          <img src="/Assests/holiday.png" alt="Holiday Banner" class="img-fluid w-100 mb-4">
+        </div>
+
+        <!-- Content (always visible) -->
+        <div class="col-12 text-center text-lg-start holiday-content">
+          <h3 class="fw-normal fs-1">It's</h3>
+          <h3 class="fw-normal fs-1">Sparkling <span class="fw-bold">Holiday Season</span></h3>
+          <p class="fs-5 mb-2">It's time to sparkle! Shop the most beautiful</p>
+          <p class="fs-5 mb-4">jewelry to give – or to keep for yourself.</p>
+          <a href="#" class="btn btn-outline-dark btn-lg">SURPRISE FOR LOVED ONE</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Instagram Section -->
+  <section class="instagram-section py-5 my-5">
+    <div class="container-fluid px-5">
+      <div class="row align-items-center">
+
+        <!-- Left Content -->
+        <div class="col-lg-3 text-start mx-5 px-5">
+          <img src="Assests/instagram-logo.png" alt="Insta" class="mb-3" width="50">
+          <h2 class="mb-3">#diamonds</h2>
+          <p class="mb-1">Sed do eiusmod tempor incididunt ut labore et dolore magna.</p>
+          <p class="mb-1">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          <p class="mb-1">Ut enim ad minim veniam, quis nostrud exercitation ullamco.</p>
+          <p class="mb-1">Duis aute irure dolor in reprehenderit in voluptate velit esse.</p>
+          <p class="mb-1">Excepteur sint occaecat cupidatat non proident.</p>
+          <p class="mb-4">Sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+          <a href="#" class="text-decoration-none">SHOW MORE</a>
+        </div>
+
+        <!-- Right Image -->
+        <div class="col-lg-6 text-center">
+          <img src="Assests/instagram.png" alt="Diamond Showcase" class="img-fluid rounded">
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonial Section -->
+  <section class="testimonial-section py-5 my-5 text-dark">
+    <div class="container text-center py-5">
+      <!-- Heading -->
+      <h5 class="fw-bold mb-3">Our Testimonials</h5>
+      <p class="mb-5">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam dictum, purus a efficitur pretium,
+        nisl elit fermentum elit, nec elementum elit magna at nisi.
+      </p>
+
+      <!-- ✅ Desktop View (grid, no carousel) -->
+      <div class="row g-5 justify-content-center d-none d-lg-flex">
+        <!-- Testimonial 1 -->
+        <div class="col-md-6">
+          <div class="card shadow d-flex flex-row align-items-center text-start p-3">
+            <div class="me-3">
+              <img src="Assests/testimonials1.png" alt="Customer 1" width="100" height="100">
+            </div>
+            <div>
+              <h6 class="fw-bold mb-2">John Doe</h6>
+              <p class="mb-1">"Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+              <p class="mb-1">Sed do eiusmod tempor incididunt ut labore et dolore magna.</p>
+              <p class="mb-0">Ut enim ad minim veniam, quis nostrud exercitation."</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="col-md-6">
+          <div class="card shadow d-flex flex-row align-items-center text-start p-3">
+            <div class="me-3">
+              <img src="Assests/testimonials2.png" alt="Customer 2" width="100" height="100">
+            </div>
+            <div>
+              <h6 class="fw-bold mb-2">Jane Smith</h6>
+              <p class="mb-1">"Duis aute irure dolor in reprehenderit in voluptate.</p>
+              <p class="mb-1">Excepteur sint occaecat cupidatat non proident.</p>
+              <p class="mb-0">Sunt in culpa qui officia deserunt mollit anim id est laborum."</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ✅ Mobile View (carousel with icons) -->
+      <div id="testimonialCarousel" class="carousel slide d-block d-lg-none" data-bs-ride="carousel">
+        <div class="carousel-inner">
+
+          <!-- Testimonial 1 -->
+          <div class="carousel-item active">
+            <div class="card shadow d-flex flex-column align-items-center text-center p-4">
+              <img src="Assests/testimonials1.png" alt="Customer 1" class="rounded-circle mb-3" width="100"
+                height="100">
+              <h6 class="fw-bold mb-2">John Doe</h6>
+              <p class="mb-1">"Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+              <p class="mb-1">Sed do eiusmod tempor incididunt ut labore et dolore magna.</p>
+              <p class="mb-0">Ut enim ad minim veniam, quis nostrud exercitation."</p>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="carousel-item">
+            <div class="card shadow d-flex flex-column align-items-center text-center p-4">
+              <img src="Assests/testimonials2.png" alt="Customer 2" class="rounded-circle mb-3" width="100"
+                height="100">
+              <h6 class="fw-bold mb-2">Jane Smith</h6>
+              <p class="mb-1">"Duis aute irure dolor in reprehenderit in voluptate.</p>
+              <p class="mb-1">Excepteur sint occaecat cupidatat non proident.</p>
+              <p class="mb-0">Sunt in culpa qui officia deserunt mollit anim id est laborum."</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Controls with icons only -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visit Our Jewelry Stores Section -->
+  <section class="visit-store-section py-5">
+    <div class="container">
+      <div class="row align-items-center">
+
+        <!-- Left Side (Image) -->
+        <div class="col-lg-6 mb-4 mb-lg-0 py-5">
+          <img src="Assests/vist-store.svg" alt="Jewelry Store" class="img-fluid rounded shadow store-section">
+        </div>
+
+        <!-- Right Side (Content) -->
+        <div class="col-lg-6 text-start py-5">
+          <h5 class="fw-bold mb-3">VISIT OUR JEWELRY STORES</h5>
+          <p class="mb-4">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          </p>
+
+          <!-- Buttons -->
+          <div class="d-flex gap-4">
+            <div class="">
+              <a href="#" class="btn btn-outline-dark me-4">BOOK AN APPOINTMENT</a> or
+              <a href="#" class="btn btn-outline-dark mx-4">REQUEST A CALLBACK</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features-section py-4 px-5">
+    <div class="text-center mx-5">
+      <div class="row justify-content-center g-4 mx-5">
+
+        <!-- Feature 1 -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="feature-item">
+            <img src="Assests/hart_2x.svg" alt="Luxury Jewellery" class="mb-3" width="50">
+            <h6 class="fw-bold">LUXURY JEWELLERY</h6>
+            <p class="mb-0">Precious jewellery you won't find anywhere else, made just for you.</p>
+          </div>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="feature-item">
+            <img src="Assests/rating.svg" alt="Exceptional Designers" class="mb-3" width="50">
+            <h6 class="fw-bold">EXCEPTIONAL DESIGNERS</h6>
+            <p class="mb-0">Handmade by the world's best jewellery designers.</p>
+          </div>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="feature-item">
+            <img src="Assests/shield.svg" alt="Quality Guaranteed" class="mb-3" width="50">
+            <h6 class="fw-bold">100% QUALITY GUARANTEED</h6>
+            <p class="mb-0">Everything is checked and authenticated by our experts.</p>
+          </div>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="feature-item">
+            <img src="Assests/award.svg" alt="Buyer Protection" class="mb-3" width="50">
+            <h6 class="fw-bold">BUYER PROTECTION</h6>
+            <p class="mb-0">We keep the money safe until your dream jewellery is in your hands.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer-section pt-5 bg-light">
+    <div class="m-5">
+      <div class="row">
+
+        <!-- Left Side (3/4 width) -->
+        <div class="col-lg-9">
+          <div class="row">
+
+            <!-- About Us -->
+            <div class="col-12 col-md-4 mb-4">
+              <h6 class="fw-bold mb-3">ABOUT US</h6>
+              <p class="mb-1"><a href="#" class="text-dark text-decoration-none">Blog</a></p>
+              <p class="mb-1"><a href="#" class="text-dark text-decoration-none">Our Story</a></p>
+              <p class="mb-1"><a href="#" class="text-dark text-decoration-none">Review</a></p>
+              <p class="mb-1"><a href="#" class="text-dark text-decoration-none">Packaging</a></p>
+              <p class="mb-0"><a href="#" class="text-dark text-decoration-none">Terms & Conditions</a></p>
+            </div>
+
+            <!-- Customer Care -->
+            <div class="col-12 col-md-4 mb-4">
+              <h6 class="fw-bold mb-3">CUSTOMER CARE</h6>
+              <p class="mb-1">Free Shipping</p>
+              <p class="mb-1">Free 30 Days Return</p>
+              <p class="mb-1">Free Lifetime Warranty</p>
+              <p class="mb-1">60-Days Free Resizing</p>
+              <p class="mb-0">Free Engraving</p>
+            </div>
+
+            <!-- Need Help -->
+            <div class="col-12 col-md-4 mb-4">
+              <h6 class="fw-bold mb-3">NEED HELP</h6>
+              <p class="mb-1">Contact Us</p>
+              <p class="mb-1">Email Us</p>
+              <p class="mb-1">Live Chat</p>
+              <p class="mb-1">Track Your Order</p>
+              <p class="mb-0">FAQs</p>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Right Side (1.5/4 width) -->
+        <div class="col-lg-3">
+          <div class="d-flex">
+            <h6 class="fw-bold mb-3">BE IN THE KNOW</h6>
+            <img class="px-2" src="logo" alt="logo" height="40" />
+          </div>
+          <p class="mb-3">Insider info on sales, new arrivals and buying jewelry like a pro.</p>
+          <p class="small mb-3">
+            By signing up you confirm that you have read the privacy policy and agree
+            that your email and the provided details will be processed.
+          </p>
+
+          <!-- Email Form -->
+          <form class="d-flex">
+            <input type="email" class="form-control me-2 border-0 border-bottom shadow-none" placeholder="Enter your email...">
+            <button type="submit" class="btn btn-dark">Send Me Updates</button>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Bottom Row -->
+      <div class="row align-items-center pt-5">
+        <!-- Left (Logo) -->
+        <div class="col-md-9 text-start">
+          <p class="mb-0"> © |
+            <a href="#" class="text-dark text-decoration-none px-4">Terms of Use</a> |
+            <a href="#" class="text-dark text-decoration-none px-4">Refund & Return Policy</a> |
+            <a href="#" class="text-dark text-decoration-none px-4">Change Cookie Preference</a>
+          </p>
+        </div>
+        <!-- Right (Links) -->
+        <div class="col-md-3 text-start py-2">
+          <img src="Assests/social.svg" alt="Logo" height="40">
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- Bootstrap Icons CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

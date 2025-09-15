@@ -1,0 +1,185 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='black' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+/* Banner image */
+.banner-img {
+  width: 100%;
+  height: 70vh;
+  object-fit: cover;
+}
+
+/* Discover Section */
+.diamond-section {
+  background: url("/Assests/discover.png") no-repeat center center/cover;
+  height: 40vh;
+  position: relative;
+}
+
+/* Black Overlay */
+.diamond-overlay {
+  width: 100%;
+  height: 100%;
+  padding: 2rem;
+}
+
+/* Diamond Images */
+.diamond-img {
+  max-height: 80px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.diamond-img:hover {
+  transform: scale(1.1);
+}
+
+/* Responsive Fixes */
+@media (max-width: 991px) {
+  .diamond-section {
+    height: auto;
+    padding: 2rem 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .diamond-section {
+    background: rgb(250, 247, 247);
+    height: auto;
+    padding: 3rem 1rem;
+  }
+
+  .diamond-img {
+    max-height: 60px;
+  }
+}
+
+/* Shop by Category Section */
+Category Cards .category-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.category-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.category-label {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #fff;
+  color: #000;
+  padding: 6px 12px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 4px 4px 0 0;
+}
+
+.wedding-ring-banner {
+  background: url("/Assests/wedding-banner.png") no-repeat center center/cover;
+  min-height: 40vh;
+}
+
+/* Heart icon top-right */
+.heart-icon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  z-index: 2;
+}
+
+/* Stars top-left */
+.stars-icon i {
+  margin-right: 2px;
+  font-size: 0.85rem;
+}
+
+/* Card hover effect */
+.card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s ease;
+}
+
+/* Default: no background (for mobile) */
+.holiday-banner {
+  background: none;
+}
+
+/* Desktop: show background */
+@media (min-width: 992px) {
+  .holiday-banner {
+    background: url("/Assests/holiday.png") no-repeat center center/cover;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    padding: 5rem;
+  }
+
+  .holiday-banner .holiday-content {
+    max-width: 600px;
+  }
+}
+
+.instagram-section img {
+  max-width: 100%;
+  height: auto;
+}
+
+.instagram-section a {
+  color: #000;
+  border-bottom: 2px solid #000;
+  padding-bottom: 2px;
+}
+
+.instagram-section a:hover {
+  color: #555;
+  border-color: #555;
+}
+
+.testimonial-section {
+  background: url('/Assests/testimonials.png') center/cover no-repeat;
+  min-height: 40vh;
+}
+
+.testimonial-section .card {
+  background: #fff;
+  border: none;
+  min-height: 250px;
+  display: flex;
+  align-items: center;
+}
+
+.testimonial-section img {
+  position: relative;
+  right: 40px;
+  object-fit: cover;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-size: 40% 40%;
+}
+
+.features-section {
+  background-color: #fdf6f0;
+}
+
+.feature-item {
+  padding: 20px;
+}
